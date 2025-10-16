@@ -1,0 +1,35 @@
+name: login_cubit_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.1   # <— HERRAMIENTA PARA ICONOS
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+# --- CONFIGURACIÓN DE ICONO (fuera de "flutter:")
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/images/logo_app.png"       # tu imagen 1024x1024 preferible
+  min_sdk_android: 21
+  # Opcionales (recomendado para Adaptive Icons):
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/images/logo_app.png"
+  adaptive_icon_monochrome: "assets/images/logo_app.png"
